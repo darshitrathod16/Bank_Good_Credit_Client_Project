@@ -8,7 +8,7 @@
 
 ## Business Problem
 
-Bank GoodCredit wants a credit score for its current credit card customers. The score should show how trustworthy a customer is, and rank customers from low risk to high risk.
+- Bank GoodCredit wants a credit score for its current credit card customers. The score should show how trustworthy a customer is, and rank customers from low risk to high risk.
 
 - **Target:** `Bad_label`
   - `0` = good credit history
