@@ -1,6 +1,6 @@
 # Bank GoodCredit – Credit Risk Scoring
 
-A credit risk project for a bank client. The goal is to predict which credit card customers are likely to miss payments, so the bank can reduce default losses.
+- A credit risk project for a bank client. The goal is to predict which credit card customers are likely to miss payments, so the bank can reduce default losses.
 
 **Project ID:** PM-PR-0015 | **Domain:** Banking – Credit Risk | **Tools:** Python, MySQL, scikit-learn, XGBoost.
 
